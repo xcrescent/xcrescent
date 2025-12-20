@@ -1,11 +1,11 @@
 <h1 align="center">Hi 👋, I'm Utkarsh Singh</h1>
-<h3 align="center">An Application developer and ML enthusiast from India</h3>
+<h3 align="center">A Software engineer and ML enthusiast from India</h3>
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=xcrescent&label=Profile%20views&color=0e75b6&style=flat" alt="xcrescent" /> </p>
 
 <p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=xcrescent" alt="xcrescent" /></a> </p>
 
-- 🌱 I’m currently learning **Application Development (Flutter) and Machine Learning (Tensorflow)**
+- 🌱 I’m currently working as a **Software Engineer**
 
 - 📫 How to reach me **usjadon19@gmail.com**
 
